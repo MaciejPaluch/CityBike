@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="CityBike.App/CityBike.App.csproj" />
+  <Project Path="CityBike.Lib/CityBike.Lib.csproj" />
+</Solution>
