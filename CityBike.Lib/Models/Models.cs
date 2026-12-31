@@ -1,4 +1,6 @@
-﻿public record Ride(
+﻿using CsvHelper;
+
+public record Ride(
     string Id, 
     BikeType BikeType, 
     DateTime StartTime,
@@ -23,6 +25,6 @@ public enum Membership
 
 public enum BikeType
 {
-    Classic,
-    Electric
+    [CsvEnumName("classic_bike")] Classic,
+    [CsvEnumName("electric_bike")] Electric
 }
